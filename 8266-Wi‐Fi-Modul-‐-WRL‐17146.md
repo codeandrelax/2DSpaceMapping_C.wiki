@@ -27,7 +27,7 @@ _Slika 1.1_ - Pinovi modula ESP-01
 
 Na prethodnoj slici dati su pinovi korištenog Wi-Fi modula, a to su:
 1. GND - masa;
-2. TX0 - Linija za slanje podataka preko UART-a;
+2. TXO - Linija za slanje podataka preko UART-a;
 3. GPIO2 - GPIO pin broj 2;
 4. CHPD - Chip Enable pin; Omogućavanje čipa se vrši spajanjem pina na VCC;
 5. GPIO0 - GPIO pin broj 0;
