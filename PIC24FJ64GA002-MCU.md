@@ -1,0 +1,26 @@
+Osnovna svojstva 28-pin MCU
+* 16bit-na modifikovana Harvard arhitektura
+* 64KB programske flash memorije
+* 8KB  internog SRAM-a
+* I/O portovi : A, B
+* 21 pin na 2 porta (A,B)
+* 16 Remappable pinova
+* 18mA sink/source na svim I/O pinovima
+* Za serijsku komunikaciju : 
+  * 2 UART modula
+  * 2 I2C  modula
+  * 2 SPI  modula
+* 5 16bit Timer/Counter sa Programabilnim Prescalerom
+* 5 16bit PWM izlaza
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/ec747ff6-81a4-4699-9c85-69edab727c9e)
+Sl1. osnovne osobine PIC24FJ64GAxx
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/b136797b-5784-4411-88a0-9a277bdebc86)
+Sl.2. 28-pin kućište
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/ee69249b-71c8-450d-8265-580bda2ec0d9)
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/3a83e6f7-5430-4ab9-9144-f062d365b70a)
+
+
+
+
