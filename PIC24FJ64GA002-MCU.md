@@ -1,4 +1,4 @@
-Osnovna svojstva 28-pin MCU
+## Osnovna svojstva 28-pin MCU
 * 16bit-na modifikovana Harvard arhitektura
 * 64KB programske flash memorije
 * 8KB  internog SRAM-a
