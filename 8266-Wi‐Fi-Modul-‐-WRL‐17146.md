@@ -18,6 +18,7 @@ Neke od karakteristika ESP8266 čipa su:
 * Podržan UART (Universal Asynchronous Receiver-Transmitter);
 * 10-bitni A/D konvertor;
 
+### Pinovi
    
 ![pinovi_wifi](https://github.com/codeandrelax/2DSpaceMapping_C/assets/128309520/9bcd35f9-f0d4-4ae5-a73a-b7f4fee6f52b)     
 _Slika 1.1_ - Pinovi modula ESP-01
