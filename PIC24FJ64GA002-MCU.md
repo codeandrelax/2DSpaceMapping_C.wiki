@@ -21,6 +21,8 @@ Sl.2. 28-pin kućište
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/ee69249b-71c8-450d-8265-580bda2ec0d9)
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/3a83e6f7-5430-4ab9-9144-f062d365b70a)
 
+## Minimalna povezanost 
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/3c8d63af-0d54-453f-a06f-dce9f7deb48f)
 
 
 
