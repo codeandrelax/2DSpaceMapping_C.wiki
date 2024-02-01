@@ -14,10 +14,10 @@
 * 5 16bit PWM izlaza
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/ec747ff6-81a4-4699-9c85-69edab727c9e)
-_Slika 1.1_ Osnovne osobine PIC24FJ64GAxx
+_Slika 1.0_ Osnovne osobine PIC24FJ64GAxx
 ![mcu_pinout](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/d29795fc-8c05-49e5-bd92-7b574a8e90fb)
 
-_Slika l.2._ 28-pin kućište
+_Slika 1.1._ 28-pin kućište
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/ee69249b-71c8-450d-8265-580bda2ec0d9)
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/3a83e6f7-5430-4ab9-9144-f062d365b70a)
