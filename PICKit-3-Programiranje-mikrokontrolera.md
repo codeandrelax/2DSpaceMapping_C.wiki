@@ -28,3 +28,16 @@ LED diode služe kao indikator stanja procesa PICKit-a i to:
     * Uspješan (zelena) - Spreman za početak programiranja ili je programiranje uspješno završeno;
     * Zauzet (narandžasta) - Uređaj je zauzet sa nekim procesom, npr. programiranje mikrokontrolera;
     * Greška (crvena) - Greška je nastala;
+
+### Programiranje mikrokontrolera
+
+Za programiranje mikrokontrolera koristićemo tzv. "Programmer-to-go" u okviru MPLAB X IDE softvera. Za korišćenje ugrađenog programera potrebno je pratiti sljedeće korake.
+1. Spojiti PICKit 3 sa računarom preko USB porta;
+2. Uvjeriti se da "Power" LED dioda svijetli. "Active" LED dioda blinka samo jednom kada je uređaj u "Programmer-to-go" režimu rada i kada je spreman za programiranje.
+3. Spojiti ICSP pinove PICKit-a i mikrokontrolera. Uređaj koji se programira treba biti spojen sa napajanjem ako se ne napaja iz PICKit-a.
+4. Pritisnuti taster na PICKit-u da bi se započelo programiranje.
+
+Tokom programiranje "Status" LED dioda će svijetliti narandžasto dok se izvršava opracija. Zeleno "Status" svjetlo signalizira uspješnu operaciju dok crveno svjetlo signalizira neuspješno programiranje. Pored toga postoje i kodovi na LED diodama koji ukazuju na druga stanja uređaja. Kodovi su dati na sljedećoj slici.
+
+![pickit_feedback](https://github.com/codeandrelax/2DSpaceMapping_C/assets/128309520/78ed241d-097a-4e01-a5c6-e7abcdbe4c61)   
+_Slika 1.2_ Povratni kodovi PICKit-a
