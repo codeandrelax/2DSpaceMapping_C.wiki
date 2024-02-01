@@ -15,3 +15,11 @@ Da bismo napravili pločicu koja će ispravno funckionisati, neophodno je da dim
 
 Vodeći se tom idejom, pronašli smo specifičan otisak i simbol tog konektora za programski paket Eagle na [linku](https://github.com/proto-pic/micro-bit-eagle-libraries), te smo taj otisak i simbol uvezli u programski paket KiCad i provjerili njegovu funkcionalost. 
 
+
+![simbol](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/5eddfc71-91ff-4cf2-9db2-c353ae8fc68f)
+
+_Slika 2. Sibmol konektora i nazivi odgovarajućih pinova_
+
+![otisak](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/0dde79ff-0323-4b93-8127-a93d21e8b096)
+
+_Slika 3. Otisak konektora_
