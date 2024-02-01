@@ -36,7 +36,7 @@ Za programiranje mikrokontrolera koristićemo tzv. "Programmer-to-go" u okviru M
 ![pickit_ss](https://github.com/codeandrelax/2DSpaceMapping_C/assets/128309520/7d85db0d-cfb5-4e42-8b0c-c2fb0dfaa8ce)   
 _Slika 1.2_ Opcija "Programmer-to-go" u okviru MPLAB X IDE softvera
 
-Za korišćenje ugrađenog programera potrebno je pratiti sljedeće korake.
+Za korišćenje ugrađenog programera potrebno je pratiti sljedeće korake:
 1. Spojiti PICKit 3 sa računarom preko USB porta;
 2. Uvjeriti se da "Power" LED dioda svijetli. "Active" LED dioda blinka samo jednom kada je uređaj u "Programmer-to-go" režimu rada i kada je spreman za programiranje.
 3. Spojiti ICSP pinove PICKit-a i mikrokontrolera. Uređaj koji se programira treba biti spojen sa napajanjem ako se ne napaja iz PICKit-a.
