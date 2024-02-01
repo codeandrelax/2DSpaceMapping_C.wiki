@@ -4,12 +4,12 @@
 _Slika 1.0_ PICKit 3 uređaj
 
 PICKit je uređaj koji služi za programiranje i dibagovanje PIC i dsPIC mikrokontrolera. Njime se upravlja preko računara koristeći MPLAB X IDE softver. PICKit 3 koristi "In-Circuit Serial Programming™(ICSP™)" i "Enhanced In-Circuit Serial Programming 2-wire" serijske interface za programiranje mikrokontrolera. Na slici 1.0 označeni su dijelovi PICKit-a 3:
-1. Dio za privjesak;
-2. USB port;
-3. Oznaka za pin 1;
-4. Konektor za programiranje;
-5. Indikacione LED diode;
-6. Taster;
+1. Dio za privjesak
+2. USB port
+3. Oznaka za pin 1
+4. Konektor za programiranje
+5. Indikacione LED diode
+6. Taster
 
 ### Spajanje PICKit-a
 
