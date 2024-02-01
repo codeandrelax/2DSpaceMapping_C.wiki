@@ -15,7 +15,7 @@
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/ec747ff6-81a4-4699-9c85-69edab727c9e)
 Sl1. osnovne osobine PIC24FJ64GAxx
-![mcu_pinout](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/d29795fc-8c05-49e5-bd92-7b574a8e90fb) 
+![mcu_pinout](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/d29795fc-8c05-49e5-bd92-7b574a8e90fb)\n
 Sl.2. 28-pin kućište
 
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/ee69249b-71c8-450d-8265-580bda2ec0d9)
