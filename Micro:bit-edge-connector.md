@@ -5,7 +5,8 @@ Da bismo mogli da poveženo našu štampanu pločicu, moramo da imamo muški kon
 Pinovi su grupisani u određene sekcije, pa tako imamo 5 grupa po 4 spojena pina i 20 separatisanih pinova, kao što je prikazanon na slici ispod
 
   
-![edge_pinout](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/4651ac98-9fb9-4bdd-a953-7fbdea13466f)
+
+![edge_pinout](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/a950baff-19d2-4bd9-963b-8740538755a7)
 
 _Slika 1. Raspored pinova na edge konektoru_
 
