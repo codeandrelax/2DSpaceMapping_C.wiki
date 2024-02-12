@@ -47,10 +47,22 @@ Da bismo fizički resetovali mikrokontroler, na ploču ćemo staviti dugme, koje
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/5346f558-1f8a-4054-b207-ddd40ab401c1)   
 _Slika 1.7_ Kućište dugmeta
 
-### Otpornik
+### Otpornici
 
-...
+Neophodne komponente za izradu pločice su otpornici. Na našoj pločici ćemo koristiti modele CRCW201010K0JNEFIF (10kOm) i ERA-8AEB241V (240Om). Oba modela su izrađena u SMD tehnologiji.
 
-### Kondenzator
 
-...
+![10k](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/65cfa1b0-651d-4809-ab80-64882f782841) 
+![240](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/17fedf93-e0ec-46d9-b6ba-0214932ebcf6)
+
+_Slika 1.8_ SMD otpornici _(lijevo 10kOm, desno 240Om)_
+
+### Kondenzatori
+
+Takođe, u kolu je neophodan određeni broj kondenzatora. Kondenzatori koje ćemo mi koristiti u našem kolu su C0603C104J1RACAUTO (0.1uF) i KAF31GR71C106KU (10uF). Oba modela kondenzatora su izrađena u SMD tehnologiji.
+
+
+![10u](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/1f87e50a-54b9-4d93-972c-1f6981c16393) 
+![01u](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/da9cd6eb-7e90-4f89-b1e9-611db557cef8)
+
+_Slika 1.9_ SMD kondenzatori _(lijevo 10uF, desno 0.1uF)_
