@@ -30,9 +30,6 @@ RESTART WiFi modula je takodje realizovan preko tastera.
   - Prikljucci 3&4 su na VDD preko 10K
 Pritiskom na taster, svi prikljucci bivaju spojeni na MASU (GND), cime se i prikljucak WiFi modula za RESET(NO 6) vodi na nizak logicki nivo, <br />
 sto ce rezultovati resetom uredjaja.
- <br />
- <br />
- <br />
 ## Edge connector 🔁 MCU
 Preko edge connector-a dovodice se
   - VDD 3.3V
