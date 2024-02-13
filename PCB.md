@@ -36,3 +36,7 @@ Preko edge connector-a dovodice se
 Te se sa MCU vode 2 linije ka edge connector-u i to za I2C komunikaciju preko I2C modula 1
   - SCL
   - SDA
+## Konacan izgled PCB plocice 
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/03a2bfcc-cf46-42e1-b7aa-dab7c68e95dd)
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/87cb87e2-eaeb-418d-8b88-63a1cbdf9dd2)
