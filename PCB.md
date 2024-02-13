@@ -13,5 +13,11 @@ Pritiskom na taster dolazi do kratkog spoja svih prikljucaka cime se priključci
  <br />
  <br />
 Tokom programiranja uredjaja potrebno je imati nesto drugaciju konfiguraciju zastitog predkola. Tako je na primjer potrebno izolovati kondenzatore od MCLR pina tokom ovog rezima. <br />
-![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/5d3749dc-d65d-4b91-843b-3b0eea6bffe4)
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/5d3749dc-d65d-4b91-843b-3b0eea6bffe4) <br />
+U nasem slucaju, ova funkcionalnost je realizovana preko slide-switcha. 
+Postavljanjem slide-switcha u NO polozaj, povezali smo MCLR sa VDD preko 10k. <br />
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/91b981ec-c727-402f-bc36-e1a55ef043bf) <br />
+ <br />
+ <br />
+
 
