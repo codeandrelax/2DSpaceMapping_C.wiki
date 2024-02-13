@@ -19,5 +19,21 @@ Postavljanjem slide-switcha u NO polozaj, povezali smo MCLR sa VDD preko 10k. <b
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/91b981ec-c727-402f-bc36-e1a55ef043bf) <br />
  <br />
  <br />
-
-
+ <br />
+Povezivanje WiFi socketa i MCU je odradjeno u skladu sa zahtjevima WRL-17146 plocice sa ESP8266 cipom kao na slici ispod <br />
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/66d229f8-f576-41cb-8057-e0f96e3b27f9)  <br />
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/918aca6d-18c1-4056-8667-6726f4348a77)  <br />
+RESTART WiFi modula je takodje realizovan preko tastera. 
+  - Prikljucci 1&2 su na GND
+  - Prikljucci 3&4 su na VDD preko 10K
+Pritiskom na taster, svi prikljucci bivaju spojeni na MASU (GND), cime se i prikljucak WiFi modula za RESET(NO 6) vodi na nizak logicki nivo, <br />
+sto ce rezultovati resetom uredjaja.
+ <br />
+ <br />
+ <br />
+Preko edge connector-a dovodice se
+  - VDD 3.3V
+  - GND 
+Te se sa MCU vode 2 linije ka edge connector-u i to za I2C komunikaciju preko I2C modula 1
+  - SCL
+  - SDA
