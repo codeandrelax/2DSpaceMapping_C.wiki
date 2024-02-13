@@ -1,4 +1,4 @@
-## MCLR pin MCU
+## MCLR pin MCU 
 MCLR pin obezbjedjuje 2 funkcionalnosti: 
   1. RESET uredjaja
   2. PROGRAMIRANJE i DEBAGOVANJE uredjaja
@@ -18,9 +18,6 @@ Tokom programiranja uredjaja potrebno je imati nesto drugaciju konfiguraciju zas
 U nasem slucaju, ova funkcionalnost je realizovana preko slide-switcha. 
 Postavljanjem slide-switcha u NO polozaj, povezali smo MCLR sa VDD preko 10k. <br />
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/91b981ec-c727-402f-bc36-e1a55ef043bf) <br />
- <br />
- <br />
- <br />
 ## WiFi socket 🔁 MCU
 Povezivanje WiFi socketa i MCU je odradjeno u skladu sa zahtjevima WRL-17146 plocice sa ESP8266 cipom kao na slici ispod <br />
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/66d229f8-f576-41cb-8057-e0f96e3b27f9)  <br />
