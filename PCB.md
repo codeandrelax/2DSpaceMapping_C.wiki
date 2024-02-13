@@ -3,6 +3,7 @@ MCLR pin obezbjedjuje 2 funkcionalnosti:
   1. RESET uredjaja
   2. PROGRAMIRANJE i DEBAGOVANJE uredjaja
 
+### Normalan rezim
 Ako trenutno nismo u rezimu PROGRAMIRANJA i DEBAGOVANJA, dovoljno bi bilo i povezivanje MCLR pina na VDD ali je bolja praksa imati zastitne komponente u vidu otpornika i kondenzatora koji bi smanjili osjetljivost ulaza MCU na lazna resetovanja koja se desavaju usljed naglih promjena napona. <br />
 Tipicna konfiguracija bi u tom slucaju bila kao na slici ispod <br />
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/df5d6276-abe8-4772-8316-30b0cb289d2c) <br />
@@ -13,6 +14,7 @@ Pritiskom na taster dolazi do kratkog spoja svih prikljucaka cime se priključci
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/e3afb865-5bd1-4a7d-addd-3fd4a10b23f7)
  <br />
  <br />
+### Rezim programiranja i debagovanja
 Tokom programiranja uredjaja potrebno je imati nesto drugaciju konfiguraciju zastitog predkola. Tako je na primjer potrebno izolovati kondenzatore od MCLR pina tokom ovog rezima. <br />
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/5d3749dc-d65d-4b91-843b-3b0eea6bffe4) <br />
 U nasem slucaju, ova funkcionalnost je realizovana preko slide-switcha. 
