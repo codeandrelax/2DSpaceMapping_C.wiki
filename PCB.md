@@ -30,7 +30,7 @@ sto ce rezultovati resetom uredjaja.
 ## Edge connector 🔁 MCU
 Preko edge connector-a dovodice se
   - VDD 3.3V
-  - GND 
+  - GND <br />
 Te se sa MCU vode 2 linije ka edge connector-u i to za I2C komunikaciju preko I2C modula 1
   - SCL
   - SDA
