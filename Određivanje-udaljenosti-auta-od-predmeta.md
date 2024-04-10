@@ -25,5 +25,9 @@ _Slika 2.2_ Prikaz vremena odziva senzora i prijema podataka
 
 
 Udaljenost nekog objekta od IR Distance Click-a može se proračunati korištenjem analogno-digitalnog konvertora. 
-Ova komponenta komunicira za mikrokontrolerom ponovu analognih vrijednosti preko OUT pina. OUT pin daje informaciju mikrokontroleru o postojanju objekta i njegove 
+Ova komponenta komunicira za mikrokontrolerom ponovu analognih vrijednosti preko OUT pina. OUT pin daje informaciju mikrokontroleru o postojanju objekta i njegove udaljenostim gdje je izlaz udaljenosti inverzno proporcionalna veličina, to jest, kako udaljenost raste, izlaz opada. 
+Glavnom kontrolnom pinu senzora se može pristupiti preko pina EN, tako da preko tog pina obezbjeđujemo rad senzora. 
+![pinovi](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/8c4f32f2-8034-45f4-89d7-a558c8cb9118)    
+_Slika 1.2_ Raspored pinova na IR Distance Click
 
+Pločica može da radi i na naponu 3.3V i na 5V, a za biranje sa kojim naponom se radi, koristi se PWR SEL jumper
