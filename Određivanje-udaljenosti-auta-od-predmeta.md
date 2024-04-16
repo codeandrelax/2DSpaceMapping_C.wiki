@@ -31,3 +31,18 @@ Glavnom kontrolnom pinu senzora se može pristupiti preko pina EN, tako da preko
 _Slika 1.2_ Raspored pinova na IR Distance Click
 
 Pločica može da radi i na naponu 3.3V i na 5V, a za biranje sa kojim naponom se radi, koristi se PWR SEL jumper
+
+# Servo motor- Servo High End Micro 
+Model servo motora je Jamara, a poznati su po pouzdanosti, preciznosti i velikoj brzini odziva. Ovaj mali analogni servo motor može da se rotira približno 180 stepeni, to jest, po 90 stepeni u oba smjera. Uprkos svojoj veličini, ovaj servo motor ima jačinu kao većina servo motora standardne veličine. 
+Servo motor ima tri izvoda: 
+* Crveni - napajanje
+* Narandžasti - upravljački PWM signal
+* Smeđi - Uzemljenje
+
+Radni napon servo motora je 4.8V, tj priblizno 5V, a napon može ići do 6V.
+Frekvencija PWM signala je 50Hz, a ugao zakretanja zavisi od faktora popune signala. Da bismo motor okrenuli u početni ugao od 0 stepeni, to jeste da motor bude na sredini, potrebno je da pulsni signal traje 1.5ms, odnoso faktor popune treba biti 7.5%. Da bismo motor okrenuli za 90 stepeni u desno, potreban je signal koji traje 2ms, odnoso faktor popune treba biti 10%, dok je za okretanje motora za 90 stepeni u lijevo potreban signal trajanja 1ms, odnoso faktor popune je 5%.
+
+ 
+![servo1](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/b50eb075-1cdf-4e6d-9025-7040378ab09c)
+
+_Slika 3.1_ Izgled servo motora i komponenti koje dolaze uz njega
