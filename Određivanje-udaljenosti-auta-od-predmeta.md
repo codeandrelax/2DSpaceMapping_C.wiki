@@ -40,7 +40,7 @@ Servo motor ima tri izvoda:
 * Smeđi - Uzemljenje
 
 Radni napon servo motora je 4.8V, tj priblizno 5V, a napon može ići do 6V.
-Frekvencija PWM signala je 50Hz, a ugao zakretanja zavisi od faktora popune signala. Da bismo motor okrenuli u početni ugao od 0 stepeni, to jeste da motor bude na sredini, potrebno je da pulsni signal traje 1.5ms, odnoso faktor popune treba biti 7.5%. Da bismo motor okrenuli za 90 stepeni u desno, potreban je signal koji traje 2ms, odnoso faktor popune treba biti 10%, dok je za okretanje motora za 90 stepeni u lijevo potreban signal trajanja 1ms, odnoso faktor popune je 5%.
+Frekvencija PWM signala je 50Hz, a ugao zakretanja zavisi od faktora popune signala. Da bismo motor okrenuli u početni ugao od 0 stepeni, to jeste da motor bude na sredini, potrebno je da pulsni signal traje 1.5ms, odnosno faktor popune treba biti 7.5%. Da bismo motor okrenuli za 90 stepeni u desno, potreban je signal koji traje 2ms, odnoso faktor popune treba biti 10%, dok je za okretanje motora za 90 stepeni u lijevo potreban signal trajanja 1ms, odnoso faktor popune je 5%.
 
  
 ![servo1](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/b50eb075-1cdf-4e6d-9025-7040378ab09c)
