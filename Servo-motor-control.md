@@ -12,3 +12,6 @@ It's a tradeoff between better precision( 40 Hz ) and faster operation( 400 Hz )
 ![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/2b72b3d7-27f0-43d9-889c-1f748eaa7c63)
 <br> <br>
 ![](https://cdn.getmidnight.com/84f7b02a8128f5f5775611244c24b941/2023/02/ServoGif.gif)
+<br>
+<br>
+
