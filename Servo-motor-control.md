@@ -23,4 +23,6 @@ Hence servo motor is not a true PWM controlled device. <br> <br>
 _**Take an example**_ <br>
 A PWM signal with 2 ms on time and 2.5 ms period ( 80% dutycycle), delivers more power than a PWM signal with 2 ms on time and a 50 ms period ( 5% duty cycle).<br>
 But the servo would resond in the same way for both PWM signals.
+<br> <br>
 
+`DUTY = ON_TIME * 100% / PERIOD` 
