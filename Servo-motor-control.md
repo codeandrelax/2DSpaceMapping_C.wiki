@@ -14,4 +14,13 @@ It's a tradeoff between better precision( 40 Hz ) and faster operation( 400 Hz )
 ![](https://cdn.getmidnight.com/84f7b02a8128f5f5775611244c24b941/2023/02/ServoGif.gif)
 <br>
 <br>
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/34f68b57-a811-4390-bcd2-a3a3a3cf28df)
+<br>
+## Servo motor angle only depends on the ON time of the signal 
+Even if you change the frequency from 50 Hz to 100 Hz, the servo motor angle will remain the same.<br>
+Hence servo motor is not a true PWM controlled device. <br> <br>
+
+_**Take an example**_ <br>
+A PWM signal with 2 ms on time and 2.5 ms period ( 80% dutycycle), delivers more power than a PWM signal with 2 ms on time and a 50 ms period ( 5% duty cycle).<br>
+But the servo would resond in the same way for both PWM signals.
 
