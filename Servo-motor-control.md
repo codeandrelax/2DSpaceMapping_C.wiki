@@ -5,3 +5,7 @@ In the image below, you see a very common hobby servo motor. It has three pins: 
 <br>
 <br>
 # How to control servo motor?
+To control the servo motor, we send a PWM signal with a frequency _**40Hz - 400Hz**_ to the output pin. <br> <br>
+As you increase the frequency of the PWM signal, the time given for the servo to reach new posistion reduces.<br>
+_**400 Hz implies a latency of 2.5 ms**_ versus _**25 ms latency ( 40 Hz )**_.<br>
+It's a tradeoff between better precision( 40 Hz ) and faster operation( 400 Hz ).
