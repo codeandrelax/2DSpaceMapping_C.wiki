@@ -27,10 +27,18 @@ _Slika 2.2_ Prikaz vremena odziva senzora i prijema podataka
 Udaljenost nekog objekta od IR Distance Click-a može se proračunati korištenjem analogno-digitalnog konvertora. 
 Ova komponenta komunicira za mikrokontrolerom ponovu analognih vrijednosti preko OUT pina. OUT pin daje informaciju mikrokontroleru o postojanju objekta i njegove udaljenostim gdje je izlaz udaljenosti inverzno proporcionalna veličina, to jest, kako udaljenost raste, izlaz opada. 
 Glavnom kontrolnom pinu senzora se može pristupiti preko pina EN, tako da preko tog pina obezbjeđujemo rad senzora. 
+
 ![pinovi](https://github.com/codeandrelax/2DSpaceMapping_C/assets/75744734/8c4f32f2-8034-45f4-89d7-a558c8cb9118)    
-_Slika 1.2_ Raspored pinova na IR Distance Click
+_Slika 2.3_ Raspored pinova na IR Distance Click
 
 Pločica može da radi i na naponu 3.3V i na 5V, a za biranje sa kojim naponom se radi, koristi se PWR SEL jumper
+
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/128309520/176ae6ba-f03f-46a0-b836-e620b02b5094)
+
+_Slika 2.4_ Zavisnost izlaznog napona senzora od udaljenosti
+
+Na slici 2.4 prikazana je zavisnost izlaznog napona senzora od udaljenosti predmeta od senzora. Postoje dvije krive za napajanje od 3,3V i 5V, respektivno. U našem slučaju posmatraćemo krivu za 3,3V. Uočljivo je da je karakteristika nelinearna, te da je izlazni napon za udaljenost od 10cm približno 1,9V.
+
 
 # Servo motor- Servo High End Micro 
 Model servo motora je Jamara, a poznati su po pouzdanosti, preciznosti i velikoj brzini odziva. Ovaj mali analogni servo motor može da se rotira približno 180 stepeni, to jest, po 90 stepeni u oba smjera. Uprkos svojoj veličini, ovaj servo motor ima jačinu kao većina servo motora standardne veličine. 
