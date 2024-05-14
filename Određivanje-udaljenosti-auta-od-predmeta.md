@@ -41,6 +41,34 @@ Na slici 2.4 prikazana je zavisnost izlaznog napona senzora od udaljenosti predm
 
 
 # Servo motor- Servo High End Micro 
+
+Servo motor je elektromehanički uredjaj. Prima [PWM](https://blog.wokwi.com/explore-pwm-with-logic-analyzer/) (Pulse Width Modulation) signale <br> i mjeri "on-time pulse width". Posjeduje takodje i potenciometar. <br> <br>
+Na slici ispod, moye se vidjeti uobicajen hobi servo motor. Posjeduje 3 pina: <br>
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/a4bc88a0-884b-46af-a773-250f33cb7ed3)
+<br>
+<br>
+# Kako kontrolisati servo motor?
+Za kontrolu servo motor, šaljemo PWM signal fekvencije _**40Hz - 400Hz**_ na izlazni pin. <br> <br>
+Kako se povecava frekvencija PWM signala, vrijeme potrebno da servo motor dostigne novu poziciju se smanjuje.<br>
+_**400 Hz implicira kasnjenje od 2.5 ms**_ VS _**25 ms kasnjenje ( 40 Hz )**_.<br>
+Ovo je ILI-ILI situacija izmedju veće preciznosti( 40 Hz ) i bržeg operisanja/reagovanja( 400 Hz ). <br> <br>
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/2b72b3d7-27f0-43d9-889c-1f748eaa7c63)
+<br> <br>
+![](https://cdn.getmidnight.com/84f7b02a8128f5f5775611244c24b941/2023/02/ServoGif.gif)
+<br>
+<br>
+![image](https://github.com/codeandrelax/2DSpaceMapping_C/assets/93439549/34f68b57-a811-4390-bcd2-a3a3a3cf28df)
+<br>
+## Servo motor ugao jedino zavisi od "ON time" signala 
+Čak iako promijenimo frekvenciju sa 50 Hz na 100 Hz, servo motor ugao će ostati isti.<br>
+Servo motor ipak nije pravi PWM-kontrolisani uređaj. <br> <br>
+
+_**Primjer**_ <br>
+A PWM signal with 2 ms on time and 2.5 ms period ( 80% dutycycle), delivers more power than a PWM signal with 2 ms on time and a 50 ms period ( 5% duty cycle).<br>
+But the servo would resond in the same way for both PWM signals.
+<br> <br>
+
+`DUTY = ON_TIME * 100% / PERIOD` 
 Model servo motora je Jamara, a poznati su po pouzdanosti, preciznosti i velikoj brzini odziva. Ovaj mali analogni servo motor može da se rotira približno 180 stepeni, to jest, po 90 stepeni u oba smjera. Uprkos svojoj veličini, ovaj servo motor ima jačinu kao većina servo motora standardne veličine. 
 Servo motor ima tri izvoda: 
 * Crveni - napajanje
