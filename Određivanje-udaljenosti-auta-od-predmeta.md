@@ -64,16 +64,13 @@ Ovo je ILI-ILI situacija izmedju veće preciznosti( 40 Hz ) i bržeg operisanja/
 Servo motor ipak nije pravi PWM-kontrolisani uređaj. <br> <br>
 
 _**Primjer**_ <br>
-A PWM signal with 2 ms on time and 2.5 ms period ( 80% dutycycle), delivers more power than a PWM signal with 2 ms on time and a 50 ms period ( 5% duty cycle).<br>
-But the servo would resond in the same way for both PWM signals.
+PWM signal sa 2 ms on time i 2.5 ms period ( 80% dutycycle), dobavlja više snage nego PWM signal a 2 ms on time i 50 ms period ( 5% duty cycle).<br>
+ALi će servo motor reagovati na isti način u oba slučaja.
 <br> <br>
 
 `DUTY = ON_TIME * 100% / PERIOD` 
+<br> <br>
 Model servo motora je Jamara, a poznati su po pouzdanosti, preciznosti i velikoj brzini odziva. Ovaj mali analogni servo motor može da se rotira približno 180 stepeni, to jest, po 90 stepeni u oba smjera. Uprkos svojoj veličini, ovaj servo motor ima jačinu kao većina servo motora standardne veličine. 
-Servo motor ima tri izvoda: 
-* Crveni - napajanje
-* Narandžasti - upravljački PWM signal
-* Smeđi - Uzemljenje
 
 Radni napon servo motora je 4.8V, tj priblizno 5V, a napon može ići do 6V.
 Frekvencija PWM signala je 50Hz, a ugao zakretanja zavisi od faktora popune signala. Da bismo motor okrenuli u početni ugao od 0 stepeni, to jeste da motor bude na sredini, potrebno je da pulsni signal traje 1.5ms, odnosno faktor popune treba biti 7.5%. Da bismo motor okrenuli za 90 stepeni u desno, potreban je signal koji traje 2ms, odnoso faktor popune treba biti 10%, dok je za okretanje motora za 90 stepeni u lijevo potreban signal trajanja 1ms, odnoso faktor popune je 5%.
